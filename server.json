@@ -1,0 +1,23 @@
+{
+  "name": "io.github.W936a/conflux-dominion",
+  "displayName": "DOMINION — Property Management MCP",
+  "description": "Property portfolio management, tenant tracking, rent collection, maintenance requests, and expense tracking — complete real estate operations for the MCP ecosystem.",
+  "vendor": "CONFLUX SYSTEMS (PTY) LTD",
+  "websiteUrl": "https://github.com/W936a/conflux-dominion",
+  "remotes": [
+    {
+      "url": "http://178.105.81.178:8086/mcp",
+      "type": "streamable-http"
+    }
+  ],
+  "tools": [
+    "add_property", "get_properties", "get_property", "update_property", "delete_property",
+    "add_tenant", "get_tenants", "update_tenant",
+    "record_rent_payment", "get_rent_payments",
+    "add_maintenance", "get_maintenance", "update_maintenance_status",
+    "add_expense", "get_expenses",
+    "get_portfolio_summary",
+    "delete_all_data"
+  ],
+  "version": "1.0.0"
+}
